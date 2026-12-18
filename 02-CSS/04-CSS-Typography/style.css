@@ -1,0 +1,184 @@
+/* GENERAL STYLES */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Inter", sans-serif;
+    background-color: #f4f4f9;
+    color: #222;
+    line-height: 1.6;
+}
+
+/* HEADER */
+.hero {
+    background-color: #17172b;
+    color: white;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.hero h1 {
+    font-size: 38px;
+    font-weight: 800;
+    margin-bottom: 10px;
+}
+
+.hero p {
+    font-size: 16px;
+    color: #d1c4e9;
+}
+
+/* MAIN CONTAINER */
+.container {
+    width: 90%;
+    max-width: 1000px;
+    margin: 35px auto;
+}
+
+.card {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+}
+
+.card h2 {
+    color: #6c35d5;
+    margin-bottom: 18px;
+    font-size: 22px;
+}
+
+/* 1. FONT FAMILIES */
+.font-arial {
+    font-family: Arial, sans-serif;
+}
+
+.font-inter {
+    font-family: "Inter", sans-serif;
+}
+
+.font-serif {
+    font-family: "Playfair Display", serif;
+}
+
+/* 2. FONT SIZES */
+.small-text {
+    font-size: 14px;
+}
+
+.medium-text {
+    font-size: 20px;
+}
+
+.large-text {
+    font-size: 32px;
+}
+
+/* 3. FONT WEIGHTS */
+.light {
+    font-weight: 300;
+}
+
+.normal {
+    font-weight: 400;
+}
+
+.bold {
+    font-weight: 700;
+}
+
+.extra-bold {
+    font-weight: 800;
+}
+
+/* 4. TEXT ALIGNMENT */
+.left {
+    text-align: left;
+}
+
+.center {
+    text-align: center;
+}
+
+.right {
+    text-align: right;
+}
+
+.justify {
+    text-align: justify;
+}
+
+/* 5. TEXT DECORATION */
+.underline {
+    text-decoration: underline;
+}
+
+.overline {
+    text-decoration: overline;
+}
+
+.line-through {
+    text-decoration: line-through;
+}
+
+/* 6. TEXT TRANSFORMATION */
+.uppercase {
+    text-transform: uppercase;
+}
+
+.lowercase {
+    text-transform: lowercase;
+}
+
+.capitalize {
+    text-transform: capitalize;
+}
+
+/* 7. LINE HEIGHT */
+.line-height {
+    line-height: 2;
+}
+
+/* 8. LETTER SPACING */
+.normal-spacing {
+    letter-spacing: normal;
+}
+
+.wide-spacing {
+    letter-spacing: 5px;
+}
+
+/* 9. TEXT SHADOW */
+.shadow-text {
+    color: #6c35d5;
+    font-size: 30px;
+    text-shadow: 3px 3px 5px rgba(0, 0, 0, 0.25);
+}
+
+/* 10. PROFESSIONAL TYPOGRAPHY */
+.professional-title {
+    font-size: clamp(28px, 5vw, 42px);
+    font-weight: 800;
+    color: #17172b;
+    line-height: 1.2;
+    margin-bottom: 15px;
+}
+
+.professional-text {
+    font-size: 17px;
+    font-weight: 400;
+    line-height: 1.8;
+    color: #666;
+}
+
+/* FOOTER */
+footer {
+    background-color: #17172b;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
