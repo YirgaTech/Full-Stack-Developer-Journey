@@ -1,0 +1,120 @@
+/* 1. Element Selector */
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f9;
+    color: #222;
+    margin: 0;
+    line-height: 1.6;
+}
+
+p {
+    font-size: 16px;
+}
+
+/* Header */
+header {
+    background-color: #17172b;
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+/* Container */
+.container {
+    width: 90%;
+    max-width: 900px;
+    margin: 30px auto;
+}
+
+/* 2. Class Selector */
+.card {
+    background-color: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.highlight {
+    color: #6c35d5;
+    font-weight: bold;
+}
+
+/* 3. ID Selector */
+#unique-section {
+    background-color: #e8ddff;
+    padding: 20px;
+    border-left: 5px solid #6c35d5;
+}
+
+/* 4. Group Selector */
+h2,
+h3 {
+    color: #6c35d5;
+}
+
+/* 5. Descendant Selector */
+.descendant p {
+    color: #e67e22;
+    font-weight: bold;
+}
+
+/* 6. Child Selector */
+.parent > p {
+    color: green;
+    font-weight: bold;
+}
+
+/* 7. Attribute Selector */
+input[type="text"],
+input[type="email"] {
+    padding: 12px;
+    border: 1px solid #ccc;
+    border-radius: 6px;
+    width: 250px;
+    max-width: 90%;
+}
+
+/* 8. Pseudo-Classes */
+.hover-button {
+    background-color: #6c35d5;
+    color: white;
+    padding: 12px 20px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.hover-button:hover {
+    background-color: #3e1b85;
+}
+
+input:focus {
+    outline: 2px solid #6c35d5;
+    border-color: #6c35d5;
+}
+
+/* 9. Pseudo-Elements */
+.pseudo p::before {
+    content: "★ ";
+    color: orange;
+}
+
+.pseudo p::after {
+    content: " ✓";
+    color: green;
+}
+
+/* Sections */
+section {
+    background-color: white;
+    padding: 20px;
+    margin-bottom: 20px;
+    border-radius: 10px;
+}
+
+/* Footer */
+footer {
+    background-color: #17172b;
+    color: white;
+    text-align: center;
+    padding: 15px;
+}
