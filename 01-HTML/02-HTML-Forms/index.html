@@ -1,0 +1,162 @@
+<!doctype html>
+
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+    <title>HTML Forms Practice\</title>
+  </head>
+
+  <body>
+    <header>
+      <h1>Registration Form</h1>
+      <p>Welcome! Please complete the form below.</p>
+    </header>
+
+    <main>
+      <form action="#" method="POST">
+        <!-- Full Name -->
+        <div>
+          <label for="fullname">Full Name:</label>
+          <input
+            type="text"
+            id="fullname"
+            name="fullname"
+            placeholder="Enter your full name"
+            required
+          />
+        </div>
+
+        <br />
+
+        <!-- Email -->
+        <div>
+          <label for="email">Email Address:</label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="example@email.com"
+            required
+          />
+        </div>
+
+        <br />
+
+        <!-- Password -->
+        <div>
+          <label for="password">Password:</label>
+          <input
+            type="password"
+            id="password"
+            name="password"
+            placeholder="Enter your password"
+            minlength="8"
+            required
+          />
+        </div>
+
+        <br />
+
+        <!-- Phone -->
+        <div>
+          <label for="phone">Phone Number:</label>
+          <input
+            type="tel"
+            id="phone"
+            name="phone"
+            placeholder="Enter your phone number"
+          />
+        </div>
+
+        <br />
+
+        <!-- Date of Birth -->
+        <div>
+          <label for="dob">Date of Birth:</label>
+          <input type="date" id="dob" name="dob" />
+        </div>
+
+        <br />
+
+        <!-- Gender -->
+        <fieldset>
+          <legend>Gender:</legend>
+
+          <input type="radio" id="male" name="gender" value="male" />
+          <label for="male">Male</label>
+
+          <input type="radio" id="female" name="gender" value="female" />
+          <label for="female">Female</label>
+
+          <input type="radio" id="other" name="gender" value="other" />
+          <label for="other">Other</label>
+        </fieldset>
+
+        <br />
+
+        <!-- Country -->
+        <div>
+          <label for="country">Country:</label>
+
+          <select id="country" name="country" required>
+            <option value="">Select your country</option>
+            <option value="ethiopia">Ethiopia</option>
+            <option value="kenya">Kenya</option>
+            <option value="usa">United States</option>
+            <option value="uk">United Kingdom</option>
+            <option value="canada">Canada</option>
+          </select>
+        </div>
+
+        <br />
+
+        <!-- Skills -->
+        <fieldset>
+          <legend>Select Your Skills:</legend>
+
+          <input type="checkbox" id="html" name="skills" value="HTML" />
+          <label for="html">HTML</label>
+
+          <input type="checkbox" id="css" name="skills" value="CSS" />
+          <label for="css">CSS</label>
+
+          <input
+            type="checkbox"
+            id="javascript"
+            name="skills"
+            value="JavaScript"
+          />
+          <label for="javascript">JavaScript</label>
+        </fieldset>
+
+        <br />
+
+        <!-- Message -->
+        <div>
+          <label for="message">Your Message:</label>
+          <br />
+
+          <textarea
+            id="message"
+            name="message"
+            rows="5"
+            cols="40"
+            placeholder="Write your message here..."
+          ></textarea>
+        </div>
+
+        <br />
+
+        <!-- Buttons -->
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+      </form>
+    </main>
+
+    <footer>
+      <p>&copy; 2026 HTML Forms Practice. All rights reserved.</p>
+    </footer>
+  </body>
+</html>
