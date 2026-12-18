@@ -1,28 +1,34 @@
 # HTML Forms Practice
 
 ## Project Overview
-A practical HTML project demonstrating different HTML form elements.
+A practical HTML5 project demonstrating form elements and user input handling.
 
 ## Technologies
 - HTML5
 
-## Features
-- Text input
-- Email input
-- Password input
-- Phone number input
-- Date input
-- Radio buttons
+## Topics Covered
+- HTML Forms
+- Text and Email Inputs
+- Password and Telephone Inputs
+- Date Input
+- Radio Buttons
 - Checkboxes
-- Dropdown selection
+- Select and Option
 - Textarea
-- Submit and reset buttons
+- Fieldset and Legend
+- Form Validation
+- Submit and Reset Buttons
 
-## Learning Objectives
-- Understand HTML form structure.
-- Practice different input types.
-- Use labels and fieldsets.
-- Understand form attributes and validation.
+## Project Structure
+
+```text
+02-HTML-Forms/
+├── index.html
+└── README.md
+```
+
+## How to Run
+Open index.html in your web browser.
 
 ## Author
 Yirgalem Birhanie
