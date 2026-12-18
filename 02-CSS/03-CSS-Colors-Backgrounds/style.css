@@ -1,0 +1,150 @@
+/* GENERAL STYLES */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f9;
+    color: #222;
+    line-height: 1.6;
+}
+
+/* HEADER */
+.hero {
+    background-color: #17172b;
+    color: white;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.hero h1 {
+    font-size: 36px;
+    margin-bottom: 10px;
+}
+
+/* MAIN CONTAINER */
+.container {
+    width: 90%;
+    max-width: 1000px;
+    margin: 35px auto;
+}
+
+section {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.06);
+}
+
+section h2 {
+    color: #6c35d5;
+    margin-bottom: 15px;
+}
+
+/* COLOR BOXES */
+.color-box {
+    padding: 30px;
+    color: white;
+    text-align: center;
+    font-weight: bold;
+    border-radius: 8px;
+}
+
+/* 1. NAMED COLORS */
+.named {
+    background-color: tomato;
+}
+
+/* 2. HEX COLORS */
+.hex {
+    background-color: #6c35d5;
+}
+
+/* 3. RGB COLORS */
+.rgb {
+    background-color: rgb(46, 204, 113);
+}
+
+/* 4. RGBA COLORS */
+.rgba-background {
+    background-color: #17172b;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.rgba {
+    background-color: rgba(108, 53, 213, 0.65);
+}
+
+/* 5. HSL COLORS */
+.hsl {
+    background-color: hsl(270, 70%, 50%);
+}
+
+/* 6. HSLA COLORS */
+.hsla {
+    background-color: hsla(15, 90%, 50%, 0.75);
+}
+
+/* 7. BACKGROUND COLOR */
+.background-color {
+    background-color: #dce8ff;
+    color: #17336b;
+    padding: 30px;
+    border-radius: 8px;
+}
+
+/* 8. BACKGROUND GRADIENT */
+.gradient {
+    background: linear-gradient(135deg, #6c35d5, #e84393);
+    color: white;
+    padding: 50px 25px;
+    text-align: center;
+    border-radius: 8px;
+}
+
+/* 9. BACKGROUND IMAGE */
+.background-image {
+    background-image: url("https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?w=1200");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    min-height: 250px;
+    color: white;
+    padding: 70px 25px;
+    text-align: center;
+    border-radius: 8px;
+}
+
+/* 10. BACKGROUND OVERLAY */
+.overlay {
+    background:
+        linear-gradient(rgba(0, 0, 0, 0.65), rgba(0, 0, 0, 0.65)),
+        url("https://images.unsplash.com/photo-1519608487953-e999c86e7455?w=1200");
+
+    background-size: cover;
+    background-position: center;
+    min-height: 250px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: white;
+    border-radius: 8px;
+}
+
+.overlay-content {
+    padding: 30px;
+}
+
+/* FOOTER */
+footer {
+    background-color: #17172b;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
