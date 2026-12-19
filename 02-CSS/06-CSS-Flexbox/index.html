@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Flexbox</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="hero">
+        <h1>CSS Flexbox</h1>
+        <p>Master modern layouts using CSS Flexbox.</p>
+    </header>
+
+    <main class="container">
+
+        <section class="card">
+            <h2>1. Display Flex</h2>
+            <div class="flex-container display-flex">
+                <div class="box">Box 1</div>
+                <div class="box">Box 2</div>
+                <div class="box">Box 3</div>
+            </div>
+        </section>
+
+        <section class="card">
+            <h2>2. Flex Direction</h2>
+            <p>Row direction:</p>
+            <div class="flex-container direction-row">
+                <div class="box">1</div>
+                <div class="box">2</div>
+                <div class="box">3</div>
+            </div>
+
+            <p>Column direction:</p>
+            <div class="flex-container direction-column">
+                <div class="box">1</div>
+                <div class="box">2</div>
+                <div class="box">3</div>
+            </div>
+        </section>
+
+        <section class="card">
+            <h2>3. Justify Content</h2>
+            <p>Space between:</p>
+            <div class="flex-container justify-between">
+                <div class="box">1</div>
+                <div class="box">2</div>
+                <div class="box">3</div>
+            </div>
+
+            <p>Space around:</p>
+            <div class="flex-container justify-around">
+                <div class="box">1</div>
+                <div class="box">2</div>
+                <div class="box">3</div>
+            </div>
+
+            <p>Center:</p>
+            <div class="flex-container justify-center">
+                <div class="box">1</div>
+                <div class="box">2</div>
+                <div class="box">3</div>
+            </div>
+        </section>
+
+        <section class="card">
+            <h2>4. Align Items</h2>
+            <div class="flex-container align-center">
+                <div class="box">Short</div>
+                <div class="box tall">Tall Box</div>
+                <div class="box">Short</div>
+            </div>
+        </section>
+
+        <section class="card">
+            <h2>5. Flex Wrap</h2>
+            <div class="flex-container flex-wrap">
+                <div class="box">Box 1</div>
+                <div class="box">Box 2</div>
+                <div class="box">Box 3</div>
+                <div class="box">Box 4</div>
+                <div class="box">Box 5</div>
+                <div class="box">Box 6</div>
+            </div>
+        </section>
+
+        <section class="card">
+            <h2>6. Gap</h2>
+            <div class="flex-container gap-example">
+                <div class="box">One</div>
+                <div class="box">Two</div>
+                <div class="box">Three</div>
+            </div>
+        </section>
+
+        <section class="card">
+            <h2>7. Flex Grow</h2>
+            <div class="flex-container grow-example">
+                <div class="box grow-one">Grow 1</div>
+                <div class="box grow-two">Grow 2</div>
+                <div class="box grow-one">Grow 1</div>
+            </div>
+        </section>
+
+        <section class="card">
+            <h2>8. Flex Shrink</h2>
+            <div class="flex-container shrink-example">
+                <div class="box shrink-zero">No Shrink</div>
+                <div class="box shrink-one">Shrink 1</div>
+                <div class="box shrink-one">Shrink 1</div>
+            </div>
+        </section>
+
+        <section class="card">
+            <h2>9. Align Self</h2>
+            <div class="flex-container align-self-example">
+                <div class="box">Normal</div>
+                <div class="box self-center">Center</div>
+                <div class="box self-end">End</div>
+            </div>
+        </section>
+
+        <section class="card">
+            <h2>10. Responsive Navigation</h2>
+            <nav class="navbar">
+                <a href="#" class="logo">YB.</a>
+
+                <div class="nav-links">
+                    <a href="#home">Home</a>
+                    <a href="#about">About</a>
+                    <a href="#services">Services</a>
+                    <a href="#contact">Contact</a>
+                </div>
+
+                <a href="#contact" class="nav-button">Let's Talk</a>
+            </nav>
+        </section>
+
+        <section class="card">
+            <h2>11. Responsive Card Layout</h2>
+            <div class="card-layout">
+                <article class="feature-card">
+                    <h3>Web Development</h3>
+                    <p>Building modern and responsive websites.</p>
+                </article>
+
+                <article class="feature-card">
+                    <h3>Frontend Development</h3>
+                    <p>Creating beautiful user interfaces.</p>
+                </article>
+
+                <article class="feature-card">
+                    <h3>Backend Development</h3>
+                    <p>Building APIs and server-side applications.</p>
+                </article>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>&copy; 2026 CSS Flexbox Practice</p>
+    </footer>
+
+</body>
+</html>
