@@ -1,0 +1,154 @@
+/* GENERAL STYLES */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f4f4f9;
+    color: #222;
+    line-height: 1.6;
+}
+
+/* HEADER */
+.hero {
+    background-color: #17172b;
+    color: white;
+    text-align: center;
+    padding: 45px 20px;
+}
+
+.hero h1 {
+    font-size: 36px;
+}
+
+/* CONTAINER */
+.container {
+    width: 90%;
+    max-width: 1000px;
+    margin: 35px auto;
+}
+
+/* CARDS */
+.card {
+    background-color: white;
+    padding: 25px;
+    margin-bottom: 25px;
+    border-radius: 12px;
+}
+
+.card h2 {
+    color: #6c35d5;
+    margin-bottom: 20px;
+}
+
+/* 1. CONTENT */
+.content-box {
+    width: 250px;
+    background-color: #dce8ff;
+    padding: 10px;
+}
+
+/* 2. PADDING */
+.padding-box {
+    background-color: #e8ddff;
+    padding: 30px;
+}
+
+/* 3. BORDER */
+.border-box {
+    padding: 20px;
+    border: 5px solid #6c35d5;
+}
+
+/* 4. MARGIN */
+.margin-example {
+    background-color: #d1f2eb;
+    padding: 20px;
+    margin: 20px;
+}
+
+.second-box {
+    background-color: #fce4ec;
+}
+
+/* 5. CONTENT BOX */
+.content-sizing {
+    box-sizing: content-box;
+    width: 300px;
+    max-width: 100%;
+    padding: 20px;
+    border: 5px solid #e67e22;
+    background-color: #fff0dc;
+}
+
+/* 6. BORDER BOX */
+.border-sizing {
+    box-sizing: border-box;
+    width: 300px;
+    max-width: 100%;
+    padding: 20px;
+    border: 5px solid #27ae60;
+    background-color: #d5f5e3;
+}
+
+/* 7. WIDTH AND HEIGHT */
+.dimensions {
+    width: 250px;
+    height: 120px;
+    max-width: 100%;
+    background-color: #dce8ff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+/* 8. BORDER RADIUS */
+.rounded-box {
+    background-color: #6c35d5;
+    color: white;
+    padding: 30px;
+    border-radius: 20px;
+    text-align: center;
+}
+
+/* 9. BOX SHADOW */
+.shadow-box {
+    background-color: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.15);
+    text-align: center;
+}
+
+/* 10. MARGIN COLLAPSE */
+.collapse-box {
+    padding: 20px;
+    text-align: center;
+    color: white;
+}
+
+.collapse-box.first {
+    background-color: #6c35d5;
+    margin-bottom: 40px;
+}
+
+.collapse-box.second {
+    background-color: #e84393;
+    margin-top: 30px;
+}
+
+.note {
+    margin-top: 20px;
+    color: #666;
+}
+
+/* FOOTER */
+footer {
+    background-color: #17172b;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
