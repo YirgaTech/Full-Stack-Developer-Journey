@@ -1,0 +1,324 @@
+/* GENERAL STYLES */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f4f8;
+    color: #222;
+    line-height: 1.6;
+}
+
+section {
+    scroll-margin-top: 100px;
+}
+
+/* 1. STICKY NAVBAR */
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    padding: 18px 8%;
+    background: #17172b;
+    color: white;
+}
+
+.nav-links {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+}
+
+.nav-links a:hover {
+    color: #a855f7;
+}
+
+/* HERO */
+.hero {
+    background: #29294a;
+    color: white;
+    text-align: center;
+    padding: 65px 20px;
+}
+
+.hero h1 {
+    font-size: 38px;
+    margin-bottom: 10px;
+}
+
+/* MAIN CONTAINER */
+.container {
+    width: min(1000px, 92%);
+    margin: 35px auto;
+}
+
+.section {
+    background: white;
+    padding: 25px;
+    margin-bottom: 30px;
+    border-radius: 10px;
+    box-shadow: 0 3px 12px rgba(0, 0, 0, 0.05);
+}
+
+.section h2 {
+    color: #6d28d9;
+    margin-bottom: 10px;
+}
+
+.section > p {
+    margin-bottom: 20px;
+}
+
+/* 2. STATIC */
+.static-box {
+    position: static;
+    background: #7c3aed;
+    color: white;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+/* 3. RELATIVE */
+.relative-container {
+    background: #ede9fe;
+    padding: 20px;
+    min-height: 130px;
+    border-radius: 8px;
+}
+
+.relative-box {
+    position: relative;
+    top: 15px;
+    left: 30px;
+
+    width: 220px;
+    padding: 20px;
+    background: #2563eb;
+    color: white;
+    border-radius: 8px;
+}
+
+/* 4. ABSOLUTE */
+.absolute-container {
+    position: relative;
+
+    width: 100%;
+    min-height: 180px;
+
+    background: #ede9fe;
+    padding: 35px;
+    border-radius: 8px;
+}
+
+.absolute-box {
+    position: absolute;
+    top: 10px;
+    right: 10px;
+
+    background: #dc2626;
+    color: white;
+    padding: 8px 15px;
+    border-radius: 20px;
+    font-size: 13px;
+}
+
+.absolute-container h3 {
+    margin-top: 45px;
+    color: #4c1d95;
+}
+
+/* 5. FIXED POSITION DEMO */
+.fixed-demo {
+    background: #e0e7ff;
+    padding: 25px;
+    border-radius: 8px;
+}
+
+/* 6. STICKY ELEMENT */
+.sticky-demo {
+    position: sticky;
+    top: 75px;
+    z-index: 10;
+
+    background: #0891b2;
+    color: white;
+    padding: 15px;
+    text-align: center;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.scroll-content {
+    background: #f3f4f6;
+    padding: 20px;
+    margin-top: 15px;
+    border-radius: 8px;
+}
+
+.scroll-content p {
+    padding: 15px 0;
+    border-bottom: 1px solid #ddd;
+}
+
+/* 7. Z-INDEX */
+.overlap-container {
+    position: relative;
+    min-height: 230px;
+    background: #f3f4f6;
+    border-radius: 8px;
+}
+
+.layer {
+    position: absolute;
+    width: 150px;
+    height: 120px;
+
+    display: grid;
+    place-items: center;
+
+    color: white;
+    font-weight: bold;
+    border-radius: 8px;
+}
+
+.layer-one {
+    top: 20px;
+    left: 20px;
+    background: #2563eb;
+    z-index: 1;
+}
+
+.layer-two {
+    top: 50px;
+    left: 80px;
+    background: #7c3aed;
+    z-index: 2;
+}
+
+.layer-three {
+    top: 80px;
+    left: 140px;
+    background: #dc2626;
+    z-index: 3;
+}
+
+/* 8. OVERFLOW */
+.overflow-box {
+    width: 100%;
+    height: 100px;
+    overflow: auto;
+
+    background: #ede9fe;
+    padding: 15px;
+    border: 2px solid #7c3aed;
+    border-radius: 8px;
+}
+
+/* FIXED BACK TO TOP BUTTON */
+.back-to-top {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    z-index: 1001;
+
+    width: 45px;
+    height: 45px;
+
+    display: grid;
+    place-items: center;
+
+    background: #7c3aed;
+    color: white;
+    text-decoration: none;
+    font-size: 25px;
+    border-radius: 50%;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.2);
+}
+
+/* FOOTER */
+.footer {
+    background: #17172b;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 768px) {
+    .navbar {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .nav-links {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .hero h1 {
+        font-size: 28px;
+    }
+
+    .relative-box {
+        left: 10px;
+        width: min(220px, 90%);
+    }
+
+    .layer {
+        width: 120px;
+        height: 100px;
+    }
+
+    .layer-two {
+        left: 65px;
+    }
+
+    .layer-three {
+        left: 110px;
+    }
+}
+
+@media (max-width: 480px) {
+    .section {
+        padding: 18px;
+    }
+
+    .nav-links {
+        font-size: 13px;
+    }
+
+    .overlap-container {
+        min-height: 200px;
+    }
+
+    .layer {
+        width: 100px;
+        height: 85px;
+        font-size: 13px;
+    }
+
+    .layer-two {
+        left: 45px;
+    }
+
+    .layer-three {
+        left: 85px;
+    }
+}

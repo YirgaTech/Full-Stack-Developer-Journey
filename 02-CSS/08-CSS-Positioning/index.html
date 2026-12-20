@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Positioning Practice</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Sticky Navigation -->
+    <nav class="navbar">
+        <h2>Positioning</h2>
+
+        <div class="nav-links">
+            <a href="#static">Static</a>
+            <a href="#relative">Relative</a>
+            <a href="#absolute">Absolute</a>
+            <a href="#fixed">Fixed</a>
+            <a href="#sticky">Sticky</a>
+        </div>
+    </nav>
+
+    <header class="hero">
+        <h1>CSS Positioning</h1>
+        <p>Learn how to control element positions using CSS.</p>
+    </header>
+
+    <main class="container">
+
+        <!-- Static -->
+        <section class="section" id="static">
+            <h2>1. Static Position</h2>
+            <p>Static is the default positioning value.</p>
+
+            <div class="static-box">
+                Static Element
+            </div>
+        </section>
+
+        <!-- Relative -->
+        <section class="section" id="relative">
+            <h2>2. Relative Position</h2>
+            <p>Relative positioning moves an element from its normal position.</p>
+
+            <div class="relative-container">
+                <div class="relative-box">
+                    Relative Element
+                </div>
+            </div>
+        </section>
+
+        <!-- Absolute -->
+        <section class="section" id="absolute">
+            <h2>3. Absolute Position</h2>
+            <p>Absolute positioning places an element relative to its positioned parent.</p>
+
+            <div class="absolute-container">
+                <div class="absolute-box">
+                    Absolute Badge
+                </div>
+
+                <h3>Product Card</h3>
+                <p>Example of an absolutely positioned badge.</p>
+            </div>
+        </section>
+
+        <!-- Fixed -->
+        <section class="section" id="fixed">
+            <h2>4. Fixed Position</h2>
+            <p>Fixed elements remain in the same position when scrolling.</p>
+
+            <div class="fixed-demo">
+                This is an example area for fixed positioning.
+            </div>
+        </section>
+
+        <!-- Sticky -->
+        <section class="section" id="sticky">
+            <h2>5. Sticky Position</h2>
+            <p>A sticky element sticks to a defined position while scrolling.</p>
+
+            <div class="sticky-demo">
+                I am a sticky element!
+            </div>
+
+            <div class="scroll-content">
+                <p>Scroll through this content to understand sticky positioning.</p>
+                <p>CSS positioning helps control where elements appear.</p>
+                <p>It is useful when building navigation menus and interfaces.</p>
+                <p>Keep scrolling to see how the sticky element behaves.</p>
+                <p>Positioning is an important CSS concept.</p>
+            </div>
+        </section>
+
+        <!-- Z-index -->
+        <section class="section">
+            <h2>6. Z-Index and Overlapping</h2>
+            <p>Z-index controls which positioned element appears on top.</p>
+
+            <div class="overlap-container">
+                <div class="layer layer-one">Layer 1</div>
+                <div class="layer layer-two">Layer 2</div>
+                <div class="layer layer-three">Layer 3</div>
+            </div>
+        </section>
+
+        <!-- Overflow -->
+        <section class="section">
+            <h2>7. Overflow</h2>
+            <p>Overflow controls content that exceeds an element's dimensions.</p>
+
+            <div class="overflow-box">
+                <p>
+                    This is a demonstration of CSS overflow.
+                    When content becomes larger than its container,
+                    the overflow property controls how that content
+                    is displayed. You can use visible, hidden,
+                    scroll, or auto.
+                </p>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- Fixed Back to Top Button -->
+    <a href="#" class="back-to-top">↑</a>
+
+    <footer class="footer">
+        <p>&copy; 2026 CSS Positioning Practice.</p>
+    </footer>
+
+</body>
+</html>
