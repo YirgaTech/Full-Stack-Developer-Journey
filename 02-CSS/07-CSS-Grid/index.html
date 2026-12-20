@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CSS Grid Practice</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="header">
+        <h1>CSS Grid Layout</h1>
+        <p>Learning modern layouts with CSS Grid</p>
+    </header>
+
+    <nav class="navbar">
+        <a href="#home">Home</a>
+        <a href="#gallery">Gallery</a>
+        <a href="#dashboard">Dashboard</a>
+        <a href="#cards">Cards</a>
+    </nav>
+
+    <main class="container">
+
+        <section class="section" id="home">
+            <h2>1. Basic Grid</h2>
+
+            <div class="basic-grid">
+                <div class="box">Item 1</div>
+                <div class="box">Item 2</div>
+                <div class="box">Item 3</div>
+                <div class="box">Item 4</div>
+                <div class="box">Item 5</div>
+                <div class="box">Item 6</div>
+            </div>
+        </section>
+
+        <section class="section" id="gallery">
+            <h2>2. Photo Gallery Layout</h2>
+
+            <div class="gallery">
+                <div class="gallery-item item-one">Photo 1</div>
+                <div class="gallery-item item-two">Photo 2</div>
+                <div class="gallery-item item-three">Photo 3</div>
+                <div class="gallery-item item-four">Photo 4</div>
+                <div class="gallery-item item-five">Photo 5</div>
+            </div>
+        </section>
+
+        <section class="section" id="dashboard">
+            <h2>3. Dashboard Layout</h2>
+
+            <div class="dashboard">
+                <aside class="sidebar">
+                    <h3>Sidebar</h3>
+                    <p>Dashboard</p>
+                    <p>Projects</p>
+                    <p>Messages</p>
+                    <p>Settings</p>
+                </aside>
+
+                <div class="dashboard-content">
+                    <div class="dashboard-card">Total Users <strong>1,250</strong></div>
+                    <div class="dashboard-card">Projects <strong>48</strong></div>
+                    <div class="dashboard-card">Messages <strong>320</strong></div>
+                    <div class="dashboard-card">Visitors <strong>8,450</strong></div>
+                    <div class="dashboard-chart">Dashboard Analytics</div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="cards">
+            <h2>4. Responsive Card Grid</h2>
+
+            <div class="card-grid">
+                <article class="card">
+                    <h3>HTML</h3>
+                    <p>Build the structure of web pages using HTML.</p>
+                </article>
+
+                <article class="card">
+                    <h3>CSS</h3>
+                    <p>Style websites and create responsive layouts.</p>
+                </article>
+
+                <article class="card">
+                    <h3>JavaScript</h3>
+                    <p>Add interactive features to websites.</p>
+                </article>
+
+                <article class="card">
+                    <h3>React</h3>
+                    <p>Build modern user interfaces with React.</p>
+                </article>
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="footer">
+        <p>&copy; 2025 CSS Grid Practice. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,241 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f4f8;
+    color: #222;
+    line-height: 1.6;
+}
+
+/* HEADER */
+.header {
+    background: #17172b;
+    color: white;
+    text-align: center;
+    padding: 35px 20px;
+}
+
+/* NAVIGATION */
+.navbar {
+    background: #29294a;
+    padding: 15px;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.navbar a:hover {
+    color: #a855f7;
+}
+
+/* MAIN CONTAINER */
+.container {
+    width: min(1100px, 92%);
+    margin: 30px auto;
+}
+
+.section {
+    margin-bottom: 45px;
+}
+
+.section h2 {
+    margin-bottom: 20px;
+    color: #29294a;
+}
+
+/* 1. BASIC GRID */
+.basic-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    grid-template-rows: repeat(2, 120px);
+    gap: 15px;
+}
+
+.box {
+    background: #7c3aed;
+    color: white;
+    display: grid;
+    place-items: center;
+    font-size: 20px;
+    border-radius: 8px;
+}
+
+/* 2. PHOTO GALLERY */
+.gallery {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-template-rows: repeat(2, 150px);
+    gap: 12px;
+}
+
+.gallery-item {
+    background: #6366f1;
+    color: white;
+    display: grid;
+    place-items: center;
+    font-weight: bold;
+    border-radius: 8px;
+}
+
+.item-one {
+    grid-column: span 2;
+    grid-row: span 2;
+    background: #7c3aed;
+}
+
+.item-two {
+    background: #2563eb;
+}
+
+.item-three {
+    background: #0891b2;
+}
+
+.item-four {
+    background: #db2777;
+}
+
+.item-five {
+    background: #9333ea;
+}
+
+/* 3. DASHBOARD */
+.dashboard {
+    display: grid;
+    grid-template-columns: 220px 1fr;
+    gap: 20px;
+    background: white;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.sidebar {
+    background: #29294a;
+    color: white;
+    padding: 20px;
+    border-radius: 8px;
+}
+
+.sidebar p {
+    margin-top: 15px;
+}
+
+.dashboard-content {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 15px;
+}
+
+.dashboard-card {
+    background: #ede9fe;
+    padding: 20px;
+    border-radius: 8px;
+    color: #4c1d95;
+}
+
+.dashboard-card strong {
+    display: block;
+    font-size: 25px;
+    margin-top: 10px;
+}
+
+.dashboard-chart {
+    grid-column: 1 / -1;
+    background: #e0e7ff;
+    padding: 45px 20px;
+    text-align: center;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+/* 4. RESPONSIVE CARD GRID */
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 10px;
+    border: 1px solid #ddd;
+    box-shadow: 0 3px 10px rgba(0, 0, 0, 0.06);
+}
+
+.card h3 {
+    color: #7c3aed;
+    margin-bottom: 10px;
+}
+
+/* FOOTER */
+.footer {
+    background: #17172b;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 768px) {
+    .basic-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .gallery {
+        grid-template-columns: repeat(2, 1fr);
+        grid-template-rows: repeat(3, 130px);
+    }
+
+    .item-one {
+        grid-column: span 2;
+        grid-row: span 1;
+    }
+
+    .dashboard {
+        grid-template-columns: 1fr;
+    }
+
+    .card-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 480px) {
+    .basic-grid {
+        grid-template-columns: 1fr;
+        grid-template-rows: repeat(6, 90px);
+    }
+
+    .gallery {
+        grid-template-columns: 1fr;
+        grid-template-rows: repeat(5, 120px);
+    }
+
+    .item-one {
+        grid-column: span 1;
+    }
+
+    .dashboard-content {
+        grid-template-columns: 1fr;
+    }
+
+    .dashboard-chart {
+        grid-column: 1;
+    }
+
+    .card-grid {
+        grid-template-columns: 1fr;
+    }
+}
