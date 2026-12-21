@@ -1,0 +1,391 @@
+/* GENERAL STYLES */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f4f8;
+    color: #222;
+    line-height: 1.6;
+}
+
+.header {
+    background: #17172b;
+    color: white;
+    text-align: center;
+    padding: 45px 20px;
+}
+
+.header h1 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+/* NAVIGATION */
+.navbar {
+    position: sticky;
+    top: 0;
+    z-index: 100;
+
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 25px;
+
+    padding: 15px;
+    background: #29294a;
+}
+
+.navbar a {
+    color: white;
+    text-decoration: none;
+    transition: color 0.3s ease;
+}
+
+.navbar a:hover {
+    color: #c084fc;
+}
+
+/* MAIN CONTAINER */
+.container {
+    width: min(1100px, 92%);
+    margin: 35px auto;
+}
+
+.section {
+    background: white;
+    padding: 30px;
+    margin-bottom: 30px;
+    border-radius: 12px;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.section h2 {
+    color: #6d28d9;
+    margin-bottom: 10px;
+}
+
+.section > p {
+    margin-bottom: 25px;
+}
+
+/* 1. BUTTON TRANSITIONS */
+.button-group {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.btn {
+    padding: 13px 25px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 15px;
+    transition: all 0.3s ease;
+}
+
+.btn-primary {
+    background: #7c3aed;
+    color: white;
+}
+
+.btn-primary:hover {
+    background: #4c1d95;
+}
+
+.btn-scale {
+    background: #2563eb;
+    color: white;
+}
+
+.btn-scale:hover {
+    transform: scale(1.1);
+}
+
+.btn-slide {
+    background: #0891b2;
+    color: white;
+}
+
+.btn-slide:hover {
+    transform: translateY(-6px);
+}
+
+/* 2. HOVER CARDS */
+.card-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+
+.card {
+    background: #f5f3ff;
+    padding: 25px;
+    text-align: center;
+    border-radius: 12px;
+    border: 1px solid #ddd;
+
+    transition:
+        transform 0.3s ease,
+        box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 12px 25px rgba(124, 58, 237, 0.2);
+}
+
+.card-icon {
+    font-size: 40px;
+    margin-bottom: 10px;
+}
+
+.card h3 {
+    color: #6d28d9;
+    margin-bottom: 10px;
+}
+
+/* 3. TRANSFORM EFFECTS */
+.transform-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+    padding: 20px 0;
+}
+
+.transform-box {
+    min-height: 120px;
+    display: grid;
+    place-items: center;
+
+    background: #7c3aed;
+    color: white;
+    border-radius: 10px;
+    font-weight: bold;
+
+    transition: transform 0.4s ease;
+}
+
+.rotate:hover {
+    transform: rotate(15deg);
+}
+
+.scale:hover {
+    transform: scale(1.15);
+}
+
+.translate:hover {
+    transform: translate(10px, -10px);
+}
+
+.skew:hover {
+    transform: skew(-10deg);
+}
+
+/* 4. KEYFRAME ANIMATIONS */
+.animation-area {
+    background: #ede9fe;
+    padding: 20px;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+.moving-box {
+    width: 100px;
+    height: 100px;
+
+    display: grid;
+    place-items: center;
+
+    background: #7c3aed;
+    color: white;
+    border-radius: 10px;
+
+    animation: moveBox 4s ease-in-out infinite alternate;
+}
+
+@keyframes moveBox {
+    from {
+        transform: translateX(0);
+    }
+
+    to {
+        transform: translateX(min(65vw, 650px));
+    }
+}
+
+/* PULSE ANIMATION */
+.pulse-container {
+    margin-top: 35px;
+    text-align: center;
+}
+
+.pulse-circle {
+    width: 65px;
+    height: 65px;
+    margin: 0 auto 15px;
+
+    background: #2563eb;
+    border-radius: 50%;
+
+    animation: pulse 1.5s ease-in-out infinite;
+}
+
+@keyframes pulse {
+    0%, 100% {
+        transform: scale(1);
+        opacity: 1;
+    }
+
+    50% {
+        transform: scale(1.3);
+        opacity: 0.5;
+    }
+}
+
+/* 5. LOADING ANIMATIONS */
+.loading-container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 15px;
+    padding: 30px;
+}
+
+.spinner {
+    width: 45px;
+    height: 45px;
+
+    border: 5px solid #ddd;
+    border-top-color: #7c3aed;
+    border-radius: 50%;
+
+    animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* DOTS LOADER */
+.dots-loader {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    padding: 20px;
+}
+
+.dots-loader span {
+    width: 12px;
+    height: 12px;
+    background: #7c3aed;
+    border-radius: 50%;
+
+    animation: bounce 0.6s ease-in-out infinite alternate;
+}
+
+.dots-loader span:nth-child(2) {
+    animation-delay: 0.2s;
+}
+
+.dots-loader span:nth-child(3) {
+    animation-delay: 0.4s;
+}
+
+@keyframes bounce {
+    to {
+        transform: translateY(-15px);
+    }
+}
+
+/* 6. ANIMATED TEXT */
+.text-animation {
+    overflow: hidden;
+    text-align: center;
+}
+
+.text-animation h3 {
+    color: #7c3aed;
+    animation: fadeIn 2s ease-in-out infinite alternate;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0.3;
+        transform: translateY(15px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* FOOTER */
+.footer {
+    background: #17172b;
+    color: white;
+    text-align: center;
+    padding: 25px;
+}
+
+/* ACCESSIBILITY */
+@media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+        animation-duration: 0.01ms !important;
+        animation-iteration-count: 1 !important;
+        transition-duration: 0.01ms !important;
+        scroll-behavior: auto !important;
+    }
+}
+
+/* RESPONSIVE DESIGN */
+@media (max-width: 768px) {
+    .card-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .transform-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .header h1 {
+        font-size: 25px;
+    }
+}
+
+@media (max-width: 480px) {
+    .section {
+        padding: 20px;
+    }
+
+    .card-grid,
+    .transform-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .button-group {
+        flex-direction: column;
+    }
+
+    .btn {
+        width: 100%;
+    }
+
+    .navbar {
+        gap: 12px;
+        font-size: 13px;
+    }
+}
