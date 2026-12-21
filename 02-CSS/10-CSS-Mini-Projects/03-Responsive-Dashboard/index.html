@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Admin Dashboard</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="dashboard">
+
+        <!-- SIDEBAR -->
+        <aside class="sidebar">
+            <h2 class="brand">AdminPanel</h2>
+
+            <nav>
+                <a href="#overview" class="active">Dashboard</a>
+                <a href="#analytics">Analytics</a>
+                <a href="#users">Users</a>
+                <a href="#projects">Projects</a>
+                <a href="#settings">Settings</a>
+            </nav>
+
+            <div class="sidebar-bottom">
+                <p>Admin Account</p>
+                <strong>Administrator</strong>
+            </div>
+        </aside>
+
+        <!-- MAIN CONTENT -->
+        <main class="main-content">
+
+            <header class="topbar">
+                <div>
+                    <h1>Dashboard</h1>
+                    <p>Welcome back, Administrator!</p>
+                </div>
+
+                <div class="admin-profile">
+                    <div class="avatar">AD</div>
+                    <span>Admin</span>
+                </div>
+            </header>
+
+            <!-- STATISTICS -->
+            <section class="stats-grid" id="overview">
+
+                <article class="stat-card purple">
+                    <p>Total Users</p>
+                    <h2>2,450</h2>
+                    <span>+12% this month</span>
+                </article>
+
+                <article class="stat-card blue">
+                    <p>Total Projects</p>
+                    <h2>128</h2>
+                    <span>+8% this month</span>
+                </article>
+
+                <article class="stat-card green">
+                    <p>Total Revenue</p>
+                    <h2>$12,800</h2>
+                    <span>+18% this month</span>
+                </article>
+
+                <article class="stat-card orange">
+                    <p>Pending Tasks</p>
+                    <h2>24</h2>
+                    <span>5 need attention</span>
+                </article>
+
+            </section>
+
+            <!-- ANALYTICS -->
+            <section class="content-grid" id="analytics">
+
+                <article class="panel">
+                    <h2>Activity Overview</h2>
+                    <p class="panel-description">Weekly activity report</p>
+
+                    <div class="chart">
+                        <div class="bar-item">
+                            <div class="bar" style="--height: 45%"></div>
+                            <span>Mon</span>
+                        </div>
+
+                        <div class="bar-item">
+                            <div class="bar" style="--height: 70%"></div>
+                            <span>Tue</span>
+                        </div>
+
+                        <div class="bar-item">
+                            <div class="bar" style="--height: 55%"></div>
+                            <span>Wed</span>
+                        </div>
+
+                        <div class="bar-item">
+                            <div class="bar" style="--height: 90%"></div>
+                            <span>Thu</span>
+                        </div>
+
+                        <div class="bar-item">
+                            <div class="bar" style="--height: 65%"></div>
+                            <span>Fri</span>
+                        </div>
+
+                        <div class="bar-item">
+                            <div class="bar" style="--height: 80%"></div>
+                            <span>Sat</span>
+                        </div>
+
+                        <div class="bar-item">
+                            <div class="bar" style="--height: 40%"></div>
+                            <span>Sun</span>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="panel">
+                    <h2>Project Summary</h2>
+                    <p class="panel-description">Current project status</p>
+
+                    <div class="progress-item">
+                        <div class="progress-label">
+                            <span>Completed</span>
+                            <strong>75%</strong>
+                        </div>
+                        <div class="progress-track">
+                            <div class="progress-fill completed"></div>
+                        </div>
+                    </div>
+
+                    <div class="progress-item">
+                        <div class="progress-label">
+                            <span>In Progress</span>
+                            <strong>55%</strong>
+                        </div>
+                        <div class="progress-track">
+                            <div class="progress-fill working"></div>
+                        </div>
+                    </div>
+
+                    <div class="progress-item">
+                        <div class="progress-label">
+                            <span>Pending</span>
+                            <strong>25%</strong>
+                        </div>
+                        <div class="progress-track">
+                            <div class="progress-fill pending"></div>
+                        </div>
+                    </div>
+                </article>
+
+            </section>
+
+            <!-- RECENT USERS -->
+            <section class="panel users-panel" id="users">
+                <h2>Recent Users</h2>
+
+                <div class="table-container">
+                    <table>
+                        <thead>
+                            <tr>
+                                <th>Name</th>
+                                <th>Email</th>
+                                <th>Role</th>
+                                <th>Status</th>
+                            </tr>
+                        </thead>
+
+                        <tbody>
+                            <tr>
+                                <td>Abebe Kebede</td>
+                                <td>abebe@example.com</td>
+                                <td>Developer</td>
+                                <td><span class="status active">Active</span></td>
+                            </tr>
+
+                            <tr>
+                                <td>Hana Bekele</td>
+                                <td>hana@example.com</td>
+                                <td>Designer</td>
+                                <td><span class="status active">Active</span></td>
+                            </tr>
+
+                            <tr>
+                                <td>John Smith</td>
+                                <td>john@example.com</td>
+                                <td>Manager</td>
+                                <td><span class="status pending-status">Pending</span></td>
+                            </tr>
+
+                            <tr>
+                                <td>Sara Ali</td>
+                                <td>sara@example.com</td>
+                                <td>Developer</td>
+                                <td><span class="status active">Active</span></td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </section>
+
+            <footer>
+                <p>&copy; 2025 AdminPanel. All rights reserved.</p>
+            </footer>
+
+        </main>
+    </div>
+
+</body>
+</html>
