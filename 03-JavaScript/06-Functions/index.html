@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Functions</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <main class="container">
+        <h1>JavaScript Functions</h1>
+        <p>Learn how to create reusable JavaScript functions.</p>
+
+        <section class="card">
+            <h2>1. Function Declaration — Greeting</h2>
+            <input type="text" id="nameInput" placeholder="Enter your name">
+            <button id="greetingButton">Generate Greeting</button>
+            <p id="greetingResult" class="result"></p>
+        </section>
+
+        <section class="card">
+            <h2>2. Function Expression — Calculator</h2>
+
+            <input type="number" id="firstNumber" placeholder="First number">
+            <input type="number" id="secondNumber" placeholder="Second number">
+
+            <div class="button-group">
+                <button data-operation="add">Add (+)</button>
+                <button data-operation="subtract">Subtract (-)</button>
+                <button data-operation="multiply">Multiply (×)</button>
+                <button data-operation="divide">Divide (÷)</button>
+            </div>
+
+            <p id="calculatorResult" class="result"></p>
+        </section>
+
+        <section class="card">
+            <h2>3. Arrow Function — Even or Odd</h2>
+            <input type="number" id="evenOddInput" placeholder="Enter a number">
+            <button id="evenOddButton">Check Number</button>
+            <p id="evenOddResult" class="result"></p>
+        </section>
+
+        <section class="card">
+            <h2>4. Return Statement — Largest Number</h2>
+
+            <input type="number" id="numberOne" placeholder="First number">
+            <input type="number" id="numberTwo" placeholder="Second number">
+            <input type="number" id="numberThree" placeholder="Third number">
+
+            <button id="largestButton">Find Largest</button>
+            <p id="largestResult" class="result"></p>
+        </section>
+
+        <section class="card">
+            <h2>5. Default Parameters — Greeting</h2>
+            <input type="text" id="defaultName" placeholder="Enter your name (optional)">
+            <button id="defaultButton">Show Message</button>
+            <p id="defaultResult" class="result"></p>
+        </section>
+
+        <section class="card">
+            <h2>6. Callback Function — Calculator</h2>
+
+            <input type="number" id="callbackFirst" placeholder="First number">
+            <input type="number" id="callbackSecond" placeholder="Second number">
+
+            <button id="callbackButton">Calculate Using Callback</button>
+
+            <p id="callbackResult" class="result"></p>
+        </section>
+
+        <section class="card">
+            <h2>7. Celsius to Fahrenheit</h2>
+            <input type="number" id="celsiusInput" placeholder="Enter Celsius">
+            <button id="convertButton">Convert Temperature</button>
+            <p id="convertResult" class="result"></p>
+        </section>
+
+        <button id="resetButton" class="reset">Reset All</button>
+
+        <p id="status">Try the function examples above.</p>
+    </main>
+
+</body>
+</html>
