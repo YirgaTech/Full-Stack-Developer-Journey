@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Conditional Statements</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+
+    <main class="container">
+        <h1>JavaScript Conditional Statements</h1>
+        <p>Learn how JavaScript makes decisions.</p>
+
+        <section class="card">
+            <h2>1. Age Eligibility Checker</h2>
+
+            <input type="number" id="ageInput" placeholder="Enter your age">
+
+            <button id="checkAgeButton">Check Age</button>
+
+            <p id="ageResult"></p>
+        </section>
+
+        <section class="card">
+            <h2>2. Student Grade Calculator</h2>
+
+            <input type="number" id="scoreInput" placeholder="Enter score (0-100)">
+
+            <button id="gradeButton">Calculate Grade</button>
+
+            <p id="gradeResult"></p>
+        </section>
+
+        <section class="card">
+            <h2>3. Login Status Checker</h2>
+
+            <button id="loginButton">Login</button>
+            <button id="logoutButton">Logout</button>
+
+            <p id="loginResult">You are currently logged out.</p>
+        </section>
+
+        <section class="card">
+            <h2>4. Day Selector (Switch)</h2>
+
+            <select id="dayInput">
+                <option value="">Select a day</option>
+                <option value="1">Monday</option>
+                <option value="2">Tuesday</option>
+                <option value="3">Wednesday</option>
+                <option value="4">Thursday</option>
+                <option value="5">Friday</option>
+                <option value="6">Saturday</option>
+                <option value="7">Sunday</option>
+            </select>
+
+            <button id="dayButton">Check Day</button>
+
+            <p id="dayResult"></p>
+        </section>
+
+        <section class="card">
+            <h2>5. Truthy and Falsy Values</h2>
+
+            <button id="truthyButton">Check Values</button>
+
+            <div id="truthyResult"></div>
+        </section>
+
+        <button id="resetButton" class="reset">Reset All</button>
+
+        <p id="status">Try the examples above.</p>
+    </main>
+
+</body>
+</html>
