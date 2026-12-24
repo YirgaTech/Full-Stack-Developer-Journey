@@ -1,0 +1,94 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #080811;
+    color: white;
+    padding: 30px 15px;
+}
+
+.container {
+    width: 100%;
+    max-width: 850px;
+    margin: auto;
+    text-align: center;
+}
+
+h1 {
+    color: #aa3bff;
+    margin-bottom: 12px;
+}
+
+.container > p {
+    color: #bbbbcc;
+    margin-bottom: 25px;
+}
+
+.card {
+    background: #151525;
+    padding: 25px;
+    border-radius: 10px;
+    margin-bottom: 18px;
+    text-align: left;
+}
+
+.card h2 {
+    color: #aa3bff;
+    margin-bottom: 18px;
+}
+
+button {
+    padding: 12px 22px;
+    margin: 5px 4px;
+    background: #aa3bff;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: #8725d1;
+}
+
+input {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 12px;
+    border: 1px solid #33334a;
+    border-radius: 6px;
+    background: #080811;
+    color: white;
+}
+
+.result {
+    margin-top: 15px;
+    padding: 15px;
+    background: #080811;
+    border-radius: 6px;
+    color: #dddddd;
+    line-height: 1.8;
+    overflow-wrap: anywhere;
+    white-space: pre-wrap;
+}
+
+.table-result {
+    overflow-x: auto;
+}
+
+.reset {
+    background: #e04444;
+}
+
+.reset:hover {
+    background: #b92f2f;
+}
+
+#status {
+    margin-top: 15px;
+    color: #aa3bff;
+}
