@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JavaScript DOM Manipulation</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <header>
+    <h1>JavaScript DOM Manipulation</h1>
+    <p>Learn how JavaScript interacts with HTML elements.</p>
+  </header>
+
+  <main>
+
+    <!-- 1. getElementById -->
+    <section class="card">
+      <h2>1. Selecting Elements by ID</h2>
+      <p id="welcomeMessage">Welcome to JavaScript DOM Manipulation!</p>
+      <button id="changeText">Change Text</button>
+    </section>
+
+    <!-- 2. getElementsByClassName -->
+    <section class="card">
+      <h2>2. Selecting Elements by Class</h2>
+      <p class="highlight">First paragraph</p>
+      <p class="highlight">Second paragraph</p>
+      <p class="highlight">Third paragraph</p>
+      <button id="changeClassText">Change Paragraphs</button>
+    </section>
+
+    <!-- 3. getElementsByTagName -->
+    <section class="card">
+      <h2>3. Selecting Elements by Tag Name</h2>
+      <p>Paragraph One</p>
+      <p>Paragraph Two</p>
+      <button id="countParagraphs">Count Paragraphs</button>
+      <p id="paragraphCount"></p>
+    </section>
+
+    <!-- 4. querySelector -->
+    <section class="card">
+      <h2>4. Query Selector</h2>
+      <p class="description">This paragraph will be selected using querySelector().</p>
+      <button id="changeDescription">Change Description</button>
+    </section>
+
+    <!-- 5. querySelectorAll -->
+    <section class="card">
+      <h2>5. Query Selector All</h2>
+      <ul>
+        <li class="technology">HTML</li>
+        <li class="technology">CSS</li>
+        <li class="technology">JavaScript</li>
+      </ul>
+      <button id="highlightTechnologies">Highlight Technologies</button>
+    </section>
+
+    <!-- 6. textContent, innerText and innerHTML -->
+    <section class="card">
+      <h2>6. Changing HTML Content</h2>
+      <p id="contentExample">Original content</p>
+      <button id="changeContent">Change Content</button>
+    </section>
+
+    <!-- 7. Style Property -->
+    <section class="card">
+      <h2>7. Changing Element Styles</h2>
+      <p id="styleExample">Change my color and background!</p>
+      <button id="changeStyle">Change Style</button>
+    </section>
+
+    <!-- 8. classList -->
+    <section class="card">
+      <h2>8. Class List Methods</h2>
+      <p id="classExample">Practice adding, removing and toggling classes.</p>
+      <button id="addClass">Add Class</button>
+      <button id="removeClass">Remove Class</button>
+      <button id="toggleClass">Toggle Class</button>
+    </section>
+
+    <!-- 9. Create Elements -->
+    <section class="card">
+      <h2>9. Creating HTML Elements</h2>
+      <div id="dynamicContainer"></div>
+      <button id="createElement">Create Element</button>
+    </section>
+
+    <!-- 10. Remove Elements -->
+    <section class="card">
+      <h2>10. Removing HTML Elements</h2>
+      <ul id="removeList">
+        <li>HTML</li>
+        <li>CSS</li>
+        <li>JavaScript</li>
+      </ul>
+      <button id="removeElement">Remove Last Item</button>
+    </section>
+
+    <!-- 11. Dynamic To-Do List -->
+    <section class="card">
+      <h2>11. Dynamic To-Do List</h2>
+
+      <div class="input-group">
+        <input type="text" id="todoInput" placeholder="Enter a task">
+        <button id="addTodo">Add Task</button>
+      </div>
+
+      <ul id="todoList"></ul>
+    </section>
+
+    <!-- 12. Background Color Changer -->
+    <section class="card">
+      <h2>12. Background Color Changer</h2>
+      <button id="changeBackground">Change Background</button>
+      <button id="resetBackground">Reset Background</button>
+    </section>
+
+    <!-- 13. DOM Traversal -->
+    <section class="card">
+      <h2>13. DOM Traversal</h2>
+
+      <div id="parentElement">
+        <p id="childElement">I am a child element.</p>
+      </div>
+
+      <button id="showParent">Show Parent Element</button>
+      <p id="parentResult"></p>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>JavaScript Learning Journey &copy; 2025</p>
+  </footer>
+
+</body>
+</html>
