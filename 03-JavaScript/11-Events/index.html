@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>JavaScript Events Practice</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header>
+    <h1>JavaScript Events</h1>
+    <p>Learn how JavaScript responds to user interactions.</p>
+  </header>
+
+  <main>
+    <!-- Click Events -->
+    <section class="card">
+      <h2>1. Click Events</h2>
+      <p id="clickMessage">Click the button below.</p>
+      <button id="clickButton">Click Me</button>
+      <button id="doubleClickButton">Double Click Me</button>
+    </section>
+
+    <!-- Mouse Events -->
+    <section class="card">
+      <h2>2. Mouse Events</h2>
+      <div id="mouseBox" class="mouse-box">
+        Move your mouse here
+      </div>
+      <p id="mouseMessage">Waiting for mouse interaction...</p>
+    </section>
+
+    <!-- Keyboard Events -->
+    <section class="card">
+      <h2>3. Keyboard Events</h2>
+      <input id="keyboardInput" type="text" placeholder="Type something...">
+      <p id="keyboardMessage">Your keyboard actions will appear here.</p>
+    </section>
+
+    <!-- Input and Change Events -->
+    <section class="card">
+      <h2>4. Input and Change Events</h2>
+
+      <label for="nameInput">Your Name:</label>
+      <input id="nameInput" type="text" placeholder="Enter your name">
+
+      <p id="inputMessage">Your name will appear here.</p>
+
+      <label for="colorSelect">Choose a Color:</label>
+      <select id="colorSelect">
+        <option value="">Select a color</option>
+        <option value="purple">Purple</option>
+        <option value="blue">Blue</option>
+        <option value="green">Green</option>
+        <option value="orange">Orange</option>
+      </select>
+
+      <p id="colorMessage">No color selected.</p>
+    </section>
+
+    <!-- Form Submit and Validation -->
+    <section class="card">
+      <h2>5. Form Events and Validation</h2>
+
+      <form id="registrationForm">
+        <input
+          id="formName"
+          type="text"
+          placeholder="Enter your name"
+        >
+
+        <input
+          id="formEmail"
+          type="email"
+          placeholder="Enter your email"
+        >
+
+        <button type="submit">Register</button>
+      </form>
+
+      <p id="formMessage"></p>
+    </section>
+
+    <!-- Event Object -->
+    <section class="card">
+      <h2>6. Event Object</h2>
+      <button id="eventObjectButton">Show Event Information</button>
+      <p id="eventObjectMessage"></p>
+    </section>
+
+    <!-- Event Bubbling -->
+    <section class="card">
+      <h2>7. Event Bubbling</h2>
+
+      <div id="parentBox" class="parent-box">
+        Parent Element
+
+        <button id="childButton">Child Button</button>
+      </div>
+
+      <p id="bubblingMessage">Click the child button.</p>
+    </section>
+
+    <!-- Event Delegation -->
+    <section class="card">
+      <h2>8. Event Delegation</h2>
+
+      <div id="productContainer" class="products">
+        <button class="product" data-name="Laptop">Laptop</button>
+        <button class="product" data-name="Phone">Phone</button>
+        <button class="product" data-name="Tablet">Tablet</button>
+      </div>
+
+      <p id="productMessage">Select a product.</p>
+    </section>
+
+    <!-- Event Listener Removal -->
+    <section class="card">
+      <h2>9. Removing Event Listeners</h2>
+
+      <button id="listenerButton">Click Me</button>
+      <button id="removeListenerButton">Remove Listener</button>
+
+      <p id="listenerMessage">Listener is active.</p>
+    </section>
+
+    <!-- Interactive Color Changer -->
+    <section class="card">
+      <h2>10. Interactive Color Changer</h2>
+
+      <div id="colorBox" class="color-box">
+        Change My Color
+      </div>
+
+      <button id="changeColorButton">Change Color</button>
+    </section>
+  </main>
+
+  <footer>
+    <p>JavaScript Events Practice Project</p>
+  </footer>
+</body>
+</html>

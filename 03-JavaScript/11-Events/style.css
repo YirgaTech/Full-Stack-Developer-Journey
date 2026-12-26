@@ -1,0 +1,117 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f4f9;
+  color: #222;
+  line-height: 1.6;
+}
+
+header {
+  background: #17172b;
+  color: white;
+  text-align: center;
+  padding: 35px 20px;
+}
+
+header h1 {
+  margin-bottom: 10px;
+  color: #b56cff;
+}
+
+main {
+  width: 90%;
+  max-width: 900px;
+  margin: 30px auto;
+}
+
+.card {
+  background: white;
+  padding: 25px;
+  margin-bottom: 20px;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.07);
+}
+
+.card h2 {
+  margin-bottom: 15px;
+  color: #7135b5;
+}
+
+button {
+  background: #7135b5;
+  color: white;
+  border: none;
+  padding: 11px 18px;
+  margin: 8px 5px 8px 0;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:hover {
+  background: #51248a;
+  transform: translateY(-2px);
+}
+
+input,
+select {
+  display: block;
+  width: 100%;
+  max-width: 400px;
+  padding: 12px;
+  margin: 10px 0;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 15px;
+}
+
+.mouse-box,
+.color-box {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 120px;
+  margin: 15px 0;
+  border-radius: 10px;
+  background: #e9ddff;
+  font-weight: bold;
+  text-align: center;
+}
+
+.parent-box {
+  background: #e9ddff;
+  padding: 25px;
+  border-radius: 10px;
+}
+
+.parent-box button {
+  display: block;
+  margin-top: 15px;
+}
+
+.products {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.products button {
+  margin: 0;
+}
+
+#formMessage {
+  margin-top: 10px;
+  font-weight: bold;
+}
+
+footer {
+  text-align: center;
+  background: #17172b;
+  color: white;
+  padding: 20px;
+}
