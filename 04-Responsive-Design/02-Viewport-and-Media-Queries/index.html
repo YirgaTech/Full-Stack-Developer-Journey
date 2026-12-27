@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Viewport and Media Queries</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Viewport & Media Queries</h1>
+    </header>
+
+    <main>
+        <h2>Responsive Design Practice</h2>
+
+        <p class="description">
+            Resize your browser to see how media queries
+            change the layout for different screen sizes.
+        </p>
+
+        <section class="cards">
+            <article class="card">
+                <h3>Desktop</h3>
+                <p>Large screen layout.</p>
+            </article>
+
+            <article class="card">
+                <h3>Tablet</h3>
+                <p>Medium screen layout.</p>
+            </article>
+
+            <article class="card">
+                <h3>Mobile</h3>
+                <p>Small screen layout.</p>
+            </article>
+        </section>
+
+        <p class="screen-size">
+            Current layout:
+            <strong id="screen-type">Desktop</strong>
+        </p>
+    </main>
+
+    <script>
+        const screenType = document.getElementById("screen-type");
+
+        function updateScreenType() {
+            if (window.matchMedia("(max-width: 480px)").matches) {
+                screenType.textContent = "Mobile";
+            } else if (window.matchMedia("(max-width: 768px)").matches) {
+                screenType.textContent = "Tablet";
+            } else {
+                screenType.textContent = "Desktop";
+            }
+        }
+
+        updateScreenType();
+
+        window.addEventListener("resize", updateScreenType);
+    </script>
+
+</body>
+</html>
