@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>JavaScript Quiz App</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="quiz-container">
+        <h1>JavaScript Quiz</h1>
+        <p class="subtitle">Test your JavaScript knowledge!</p>
+
+        <div id="quiz">
+            <div class="quiz-info">
+                <span id="question-number">Question 1 of 5</span>
+                <span id="score">Score: 0</span>
+            </div>
+
+            <div class="progress-bar">
+                <div id="progress"></div>
+            </div>
+
+            <h2 id="question">Question goes here</h2>
+
+            <div id="answers" class="answers"></div>
+
+            <p id="feedback"></p>
+
+            <button id="next-btn" disabled>Next Question</button>
+        </div>
+
+        <div id="result" class="result hidden">
+            <h2>Quiz Completed!</h2>
+            <p id="final-score"></p>
+            <p id="message"></p>
+            <button id="restart-btn">Restart Quiz</button>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

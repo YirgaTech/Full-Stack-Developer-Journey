@@ -1,0 +1,158 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #080811;
+    color: white;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.quiz-container {
+    background: #151525;
+    width: 100%;
+    max-width: 550px;
+    padding: 30px;
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+h1 {
+    text-align: center;
+    color: #aa3bff;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    text-align: center;
+    color: #aaa;
+    margin-bottom: 30px;
+}
+
+.quiz-info {
+    display: flex;
+    justify-content: space-between;
+    color: #ccc;
+    margin-bottom: 15px;
+}
+
+.progress-bar {
+    width: 100%;
+    height: 8px;
+    background: #303044;
+    border-radius: 10px;
+    overflow: hidden;
+    margin-bottom: 25px;
+}
+
+#progress {
+    width: 0;
+    height: 100%;
+    background: #aa3bff;
+    transition: width 0.3s;
+}
+
+h2 {
+    margin-bottom: 20px;
+    font-size: 21px;
+}
+
+.answers {
+    display: grid;
+    gap: 12px;
+}
+
+.answer-btn {
+    width: 100%;
+    padding: 14px;
+    background: #24243a;
+    color: white;
+    border: 1px solid #44445c;
+    border-radius: 8px;
+    cursor: pointer;
+    text-align: left;
+    font-size: 16px;
+    transition: 0.2s;
+}
+
+.answer-btn:hover:not(:disabled) {
+    border-color: #aa3bff;
+    background: #302342;
+}
+
+.answer-btn:disabled {
+    cursor: not-allowed;
+}
+
+.correct {
+    background: #14532d;
+    border-color: #22c55e;
+}
+
+.wrong {
+    background: #7f1d1d;
+    border-color: #ef4444;
+}
+
+#feedback {
+    min-height: 25px;
+    margin-top: 18px;
+    font-weight: bold;
+}
+
+button {
+    font-size: 16px;
+}
+
+#next-btn,
+#restart-btn {
+    width: 100%;
+    padding: 14px;
+    margin-top: 20px;
+    border: none;
+    border-radius: 8px;
+    background: #aa3bff;
+    color: white;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+#next-btn:hover:not(:disabled),
+#restart-btn:hover {
+    background: #9225e5;
+}
+
+#next-btn:disabled {
+    opacity: 0.5;
+    cursor: not-allowed;
+}
+
+.result {
+    text-align: center;
+}
+
+.result p {
+    margin-top: 15px;
+    color: #ccc;
+}
+
+.hidden {
+    display: none;
+}
+
+@media (max-width: 480px) {
+    .quiz-container {
+        padding: 20px;
+    }
+
+    h2 {
+        font-size: 18px;
+    }
+}
