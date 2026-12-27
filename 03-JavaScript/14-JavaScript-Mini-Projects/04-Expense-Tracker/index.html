@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Expense Tracker</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <main class="container">
+        <header>
+            <h1>Expense Tracker</h1>
+            <p>Manage your money wisely.</p>
+        </header>
+
+        <section class="balance-card">
+            <h3>Current Balance</h3>
+            <h2 id="balance">$0.00</h2>
+        </section>
+
+        <section class="summary">
+            <div class="summary-card">
+                <h3>Income</h3>
+                <p id="income">$0.00</p>
+            </div>
+
+            <div class="summary-card">
+                <h3>Expenses</h3>
+                <p id="expenses">$0.00</p>
+            </div>
+        </section>
+
+        <section class="form-section">
+            <h2>Add Transaction</h2>
+
+            <form id="transaction-form">
+                <input
+                    type="text"
+                    id="description"
+                    placeholder="Transaction description"
+                    required
+                >
+
+                <input
+                    type="number"
+                    id="amount"
+                    placeholder="Amount"
+                    min="0.01"
+                    step="0.01"
+                    required
+                >
+
+                <select id="type" required>
+                    <option value="income">Income</option>
+                    <option value="expense">Expense</option>
+                </select>
+
+                <button type="submit">Add Transaction</button>
+            </form>
+        </section>
+
+        <section class="history">
+            <h2>Transaction History</h2>
+
+            <ul id="transaction-list"></ul>
+
+            <p id="empty-message">No transactions yet.</p>
+        </section>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
