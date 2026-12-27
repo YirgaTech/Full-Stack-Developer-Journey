@@ -1,0 +1,92 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f4f4f9;
+  color: #222;
+  line-height: 1.6;
+}
+
+header {
+  background: #17172b;
+  color: white;
+  text-align: center;
+  padding: 35px 20px;
+}
+
+header h1 {
+  color: #b56cff;
+  margin-bottom: 10px;
+}
+
+main {
+  width: 90%;
+  max-width: 950px;
+  margin: 30px auto;
+}
+
+.card {
+  background: white;
+  padding: 25px;
+  margin-bottom: 20px;
+  border-radius: 12px;
+  box-shadow: 0 3px 12px rgba(0, 0, 0, 0.07);
+}
+
+.card h2 {
+  color: #7135b5;
+  margin-bottom: 15px;
+}
+
+button {
+  background: #7135b5;
+  color: white;
+  border: none;
+  padding: 11px 18px;
+  margin: 8px 5px 8px 0;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #51248a;
+}
+
+.result {
+  margin-top: 15px;
+  overflow-wrap: anywhere;
+}
+
+#counter {
+  font-size: 35px;
+  font-weight: bold;
+  color: #7135b5;
+}
+
+.users-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 15px;
+  margin-top: 15px;
+}
+
+.user-card {
+  background: #f4f0fa;
+  padding: 15px;
+  border-radius: 8px;
+}
+
+.user-card h3 {
+  color: #7135b5;
+}
+
+footer {
+  background: #17172b;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}

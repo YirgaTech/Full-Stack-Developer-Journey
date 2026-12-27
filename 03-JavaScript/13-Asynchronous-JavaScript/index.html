@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Asynchronous JavaScript</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <header>
+    <h1>Asynchronous JavaScript</h1>
+    <p>Callbacks, Promises, Async/Await and Fetch API</p>
+  </header>
+
+  <main>
+
+    <section class="card">
+      <h2>1. Synchronous vs Asynchronous</h2>
+      <button id="syncButton">Run Synchronous Code</button>
+      <button id="asyncButton">Run Asynchronous Code</button>
+      <div id="executionResult" class="result"></div>
+    </section>
+
+    <section class="card">
+      <h2>2. Callbacks</h2>
+      <button id="callbackButton">Run Callback</button>
+      <p id="callbackResult" class="result"></p>
+    </section>
+
+    <section class="card">
+      <h2>3. setTimeout()</h2>
+      <button id="timeoutButton">Start Timeout</button>
+      <p id="timeoutResult" class="result"></p>
+    </section>
+
+    <section class="card">
+      <h2>4. setInterval()</h2>
+      <p id="counter">0</p>
+      <button id="startInterval">Start Counter</button>
+      <button id="stopInterval">Stop Counter</button>
+    </section>
+
+    <section class="card">
+      <h2>5. Promises</h2>
+      <button id="promiseButton">Run Promise</button>
+      <p id="promiseResult" class="result"></p>
+    </section>
+
+    <section class="card">
+      <h2>6. Promise Chaining</h2>
+      <button id="chainButton">Run Promise Chain</button>
+      <p id="chainResult" class="result"></p>
+    </section>
+
+    <section class="card">
+      <h2>7. Async/Await</h2>
+      <button id="asyncAwaitButton">Run Async/Await</button>
+      <p id="asyncAwaitResult" class="result"></p>
+    </section>
+
+    <section class="card">
+      <h2>8. Error Handling</h2>
+      <button id="errorButton">Test Error Handling</button>
+      <p id="errorResult" class="result"></p>
+    </section>
+
+    <section class="card">
+      <h2>9. Fetch API — Get Users</h2>
+      <button id="fetchUsersButton">Fetch Users</button>
+      <p id="usersStatus" class="result"></p>
+      <div id="usersContainer" class="users-grid"></div>
+    </section>
+
+    <section class="card">
+      <h2>10. Fetch API — Get a Post</h2>
+      <button id="fetchPostButton">Fetch Post</button>
+      <div id="postContainer" class="result"></div>
+    </section>
+
+    <section class="card">
+      <h2>11. Promise.all()</h2>
+      <button id="allButton">Run Promise.all()</button>
+      <p id="allResult" class="result"></p>
+    </section>
+
+    <section class="card">
+      <h2>12. Promise.race()</h2>
+      <button id="raceButton">Run Promise.race()</button>
+      <p id="raceResult" class="result"></p>
+    </section>
+
+  </main>
+
+  <footer>
+    <p>JavaScript Asynchronous Programming Practice</p>
+  </footer>
+
+</body>
+</html>
