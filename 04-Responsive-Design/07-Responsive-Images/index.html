@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Responsive Images</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header class="header">
+    <h1>Responsive Images</h1>
+    <p>Learn how images adapt to different screen sizes.</p>
+  </header>
+
+  <main class="container">
+
+    <section class="section">
+      <h2>1. Responsive Image</h2>
+      <img
+        src="images/desktop.jpg"
+        alt="Beautiful landscape"
+        class="responsive-image"
+      >
+      <p>This image automatically adjusts to its container width.</p>
+    </section>
+
+    <section class="section">
+      <h2>2. Object Fit</h2>
+      <div class="image-grid">
+        <div>
+          <img
+            src="images/profile.jpg"
+            alt="Profile portrait using cover"
+            class="fit-cover"
+          >
+          <p>Object-fit: cover</p>
+        </div>
+
+        <div>
+          <img
+            src="images/profile.jpg"
+            alt="Profile portrait using contain"
+            class="fit-contain"
+          >
+          <p>Object-fit: contain</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <h2>3. Picture Element</h2>
+
+      <picture>
+        <source
+          media="(max-width: 600px)"
+          srcset="images/mobile.jpg"
+        >
+
+        <img
+          src="images/desktop.jpg"
+          alt="Responsive landscape"
+          class="responsive-image"
+        >
+      </picture>
+
+      <p>The browser selects an image based on the screen width.</p>
+    </section>
+
+    <section class="section">
+      <h2>4. Image Gallery</h2>
+
+      <div class="gallery">
+        <img src="images/desktop.jpg" alt="Gallery image one">
+        <img src="images/profile.jpg" alt="Gallery image two">
+        <img src="images/mobile.jpg" alt="Gallery image three">
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <p>&copy; 2025 Responsive Images Practice</p>
+  </footer>
+
+</body>
+</html>
