@@ -1,0 +1,141 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  font-size: 16px;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  color: #222;
+  background-color: #f4f4f4;
+  line-height: 1.6;
+}
+
+/* Header */
+.header {
+  background-color: #222;
+  color: white;
+  text-align: center;
+  padding: 40px 20px;
+}
+
+.header h1 {
+  font-size: clamp(1.8rem, 4vw, 3rem);
+}
+
+/* Main Container */
+.container {
+  width: 90%;
+  max-width: 1000px;
+  margin: 30px auto;
+}
+
+/* Sections */
+.section {
+  background-color: white;
+  padding: 25px;
+  margin-bottom: 25px;
+  border-radius: 10px;
+}
+
+.section h2 {
+  color: #6c35c5;
+  margin-bottom: 20px;
+  font-size: clamp(1.3rem, 2.5vw, 2rem);
+}
+
+/* Responsive Heading */
+.responsive-heading {
+  font-size: clamp(2rem, 5vw, 4rem);
+  line-height: 1.2;
+  margin-bottom: 15px;
+}
+
+/* Responsive Paragraph */
+.responsive-text {
+  font-size: clamp(1rem, 1.5vw, 1.25rem);
+  line-height: 1.8;
+  max-width: 700px;
+}
+
+/* Different Units */
+.px-text {
+  font-size: 20px;
+}
+
+.rem-text {
+  font-size: 1.25rem;
+}
+
+.em-text {
+  font-size: 1.25em;
+}
+
+/* Card */
+.card {
+  max-width: 500px;
+  padding: 25px;
+  background-color: #eee;
+  border-radius: 10px;
+}
+
+.card h3 {
+  font-size: clamp(1.3rem, 3vw, 2rem);
+  margin-bottom: 10px;
+}
+
+.card p {
+  font-size: 1rem;
+  margin-bottom: 15px;
+}
+
+.card a {
+  color: #6c35c5;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+/* Text Alignment */
+.alignment-text {
+  text-align: left;
+  font-size: 1.1rem;
+}
+
+/* Footer */
+.footer {
+  background-color: #222;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+/* Tablet */
+@media (max-width: 768px) {
+  .container {
+    width: 95%;
+  }
+
+  .section {
+    padding: 20px;
+  }
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .header {
+    padding: 25px 15px;
+  }
+
+  .section {
+    padding: 15px;
+  }
+
+  .alignment-text {
+    text-align: center;
+  }
+}
