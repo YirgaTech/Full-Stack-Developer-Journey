@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <meta
+    name="description"
+    content="A responsive developer portfolio website built with HTML, CSS, and JavaScript."
+  >
+
+  <title>Developer Portfolio</title>
+
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <!-- Navigation -->
+  <header class="header">
+    <nav class="navbar">
+      <a href="#home" class="logo">DevPortfolio.</a>
+
+      <button
+        class="menu-toggle"
+        id="menuToggle"
+        aria-label="Open navigation menu"
+        aria-expanded="false"
+        aria-controls="navLinks"
+      >
+        ☰
+      </button>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+
+    <!-- Hero -->
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <p class="welcome">Welcome to my portfolio</p>
+
+        <h1>
+          Hello, I'm <span>Yirgalem</span>
+        </h1>
+
+        <h2>Full-Stack Developer</h2>
+
+        <p>
+          I build responsive, user-friendly, and modern
+          web applications using web technologies.
+        </p>
+
+        <div class="hero-buttons">
+          <a href="#projects" class="btn primary-btn">
+            View Projects
+          </a>
+
+          <a href="#contact" class="btn secondary-btn">
+            Contact Me
+          </a>
+        </div>
+      </div>
+
+      <div class="hero-image">
+        <img src="images/profile.jpg" alt="Developer profile portrait">
+      </div>
+    </section>
+
+    <!-- About -->
+    <section class="section about" id="about">
+      <h2 class="section-title">About Me</h2>
+
+      <div class="about-content">
+        <p>
+          I am a developer passionate about creating useful
+          digital experiences. I enjoy solving problems,
+          building websites, and developing modern applications.
+        </p>
+
+        <p>
+          My goal is to create accessible, responsive,
+          and high-quality web applications.
+        </p>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="section skills" id="skills">
+      <h2 class="section-title">My Skills</h2>
+
+      <div class="skills-grid">
+        <div class="skill-card">HTML5</div>
+        <div class="skill-card">CSS3</div>
+        <div class="skill-card">JavaScript</div>
+        <div class="skill-card">React</div>
+        <div class="skill-card">Node.js</div>
+        <div class="skill-card">MongoDB</div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section class="section projects" id="projects">
+      <h2 class="section-title">My Projects</h2>
+
+      <div class="projects-grid">
+
+        <article class="project-card">
+          <div class="project-image">Project 01</div>
+
+          <div class="project-info">
+            <h3>Personal Website</h3>
+            <p>A responsive personal website built with HTML and CSS.</p>
+            <a href="#contact">Learn More</a>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-image">Project 02</div>
+
+          <div class="project-info">
+            <h3>Todo Application</h3>
+            <p>A task management application using JavaScript.</p>
+            <a href="#contact">Learn More</a>
+          </div>
+        </article>
+
+        <article class="project-card">
+          <div class="project-image">Project 03</div>
+
+          <div class="project-info">
+            <h3>Portfolio Dashboard</h3>
+            <p>A modern dashboard interface for managing information.</p>
+            <a href="#contact">Learn More</a>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section contact" id="contact">
+      <h2 class="section-title">Contact Me</h2>
+
+      <p>
+        Have a project or opportunity? Let's connect.
+      </p>
+
+      <a href="mailto:example@email.com" class="btn primary-btn">
+        Send Email
+      </a>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>&copy; 2025 DevPortfolio. All rights reserved.</p>
+    <p>Built with HTML, CSS, and JavaScript.</p>
+  </footer>
+
+</body>
+</html>
